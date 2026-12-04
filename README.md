@@ -19,10 +19,6 @@ const Alireza = {
 <div align="center"><img src="https://img.shields.io/badge/●-VS%20CODE-1E1E2E?style=flat-square&logo=visualstudiocode&logoColor=38BDF8" />
 <img src="https://img.shields.io/badge/page.tsx-Next.js-111827?style=flat-square&logo=nextdotjs&logoColor=white" /></div>export default function Home() {
   return (
-    <main>
-      <h1>Hello, Alireza! 👋</h1>
-      <p>Building Something Amazing</p>
-    </main>
   );
 }
 
